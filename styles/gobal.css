@@ -41,7 +41,7 @@ h1 {
 
 h2 {
   font-size: var(--text-lg);
-  line-height: 1.2;
+  line-height: 1.2rem;
 }
 
 a {
@@ -49,22 +49,29 @@ a {
   text-decoration: none;
 }
 
-
-@media (width < 80em) {
-  :root {
-    --text-base: 0.875rem;
-    --text-lg: 1.5rem;
-    --text-xl: 2rem;
-  }
-
-}
-
 @media screen and (max-width: 667px) {
   :root {
     --text-base: 0.8125rem;
     --text-lg: 1.125rem;
-    --text-xl: 1.75rem;
+    --text-xl: 2.5rem;
   }
 
-  h1 { font-size: 2rem; }
+  h1 { 
+    font-size: var(--text-xl);
+    overflow: hidden;
+  }
+
+  h1 > div {
+    overflow: hidden;
+    display: flex;
+    margin-left: 0.875rem;
+    position: absolute;
+    line-height: 5rem;
+    margin-top: -1rem;
+  }
+
+  h2 {
+    font-size: var(--text-lg);
+    line-height: 0.875rem;
+  }
 }
